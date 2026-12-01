@@ -1,0 +1,6 @@
+# 測試時自動產生的檔案，不 commit
+server.py
+original_verybigfile.txt
+server_dir/
+client_dir/
+server.log
